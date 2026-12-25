@@ -1,6 +1,6 @@
 <!-- AUTO-GENERADO por scripts/generar_estado_actual.py — NO editar esta sección -->
-<!-- generated_at: 2026-12-24T22:42:30Z -->
-<!-- git_head: 5f55bfa -->
+<!-- generated_at: 2026-12-25T22:20:31Z -->
+<!-- git_head: 7dd73a4 -->
 <!-- git_branch: main -->
 <!--
   ⚠️  AVISO PARA AGENTES IA:
@@ -11,13 +11,13 @@
     1. py -c "from datetime import datetime,timezone,timedelta; u=datetime.now(timezone.utc); a=u-timedelta(hours=3); print('UTC:',u.strftime('%Y-%m-%d %H:%M'),'| AR:',a.strftime('%Y-%m-%d %H:%M'))"
     2. cd C:\repos\PythiaxEngine ; git log --oneline -3 ; git status --short
 
-  Si el HEAD que ves en git ≠ 5f55bfa → secciones de commits abajo DESACTUALIZADAS.
-  Si la hora real AR difiere de 2026-12-24 19:42 AR (Jue) → estado de crons abajo DESACTUALIZADO.
+  Si el HEAD que ves en git ≠ 7dd73a4 → secciones de commits abajo DESACTUALIZADAS.
+  Si la hora real AR difiere de 2026-12-25 19:20 AR (Vie) → estado de crons abajo DESACTUALIZADO.
 -->
 
 # ESTADO ACTUAL — PythiaxEngine
 
-*Auto-generado: 2026-12-24T22:42:30Z | `2026-12-24 19:42 AR (Jue)` | HEAD: `5f55bfa`*
+*Auto-generado: 2026-12-25T22:20:31Z | `2026-12-25 19:20 AR (Vie)` | HEAD: `7dd73a4`*
 
 ---
 
@@ -32,8 +32,8 @@
 > cd C:\repos\PythiaxEngine ; git log --oneline -5 ; git status --short
 > ```
 >
-> - **Si HEAD ≠ `5f55bfa`** → sección de commits desactualizada, ignorar.
-> - **Si hora AR ≠ `2026-12-24 19:42 AR (Jue)`** → estado de crons abajo desactualizado, recalcular.
+> - **Si HEAD ≠ `7dd73a4`** → sección de commits desactualizada, ignorar.
+> - **Si hora AR ≠ `2026-12-25 19:20 AR (Vie)`** → estado de crons abajo desactualizado, recalcular.
 
 ---
 
@@ -41,8 +41,8 @@
 
 | | Valor |
 |---|---|
-| Generado | `2026-12-24T22:42:30Z` |
-| Hora AR | `2026-12-24 19:42 AR (Jue)` |
+| Generado | `2026-12-25T22:20:31Z` |
+| Hora AR | `2026-12-25 19:20 AR (Vie)` |
 | Argentina | UTC-3, **sin DST** (nunca cambia) |
 | NYSE abre | 09:30 ET (EDT=UTC-4 verano) = **13:30 UTC = 10:30 AR** |
 
@@ -58,19 +58,19 @@
   20:30 UTC = 17:30 AR  [✅ PASADO]
 ```
 
-**Pipeline diario** (19:30 AR = 22:30 UTC): `✅ PASADO`
+**Pipeline diario** (19:30 AR = 22:30 UTC): `⏳ PENDIENTE`
 
 ---
 
 ## Estado git (al momento de generación)
 
-**HEAD:** `5f55bfa` — chore(auto): update ESTADO_ACTUAL → 1c2262475a15781c5addcc588929117dcf15e4e0 [skip ci]
-**Timestamp commit:** 2026-12-23 22:38:13 +0000
+**HEAD:** `7dd73a4` — chore(auto): update ESTADO_ACTUAL → 5f55bfa8e7cbe7854edf8d56adbca658cb6dd988 [skip ci]
+**Timestamp commit:** 2026-12-24 22:42:30 +0000
 **Branch:** main
 
 ### Últimos 10 commits
 ```
-5f55bfa chore(auto): update ESTADO_ACTUAL → 1c2262475a15781c5addcc588929117dcf15e4e0 [skip ci]
+7dd73a4 chore(auto): update ESTADO_ACTUAL → 5f55bfa8e7cbe7854edf8d56adbca658cb6dd988 [skip ci]
 ```
 
 ### Working tree
