@@ -1,6 +1,6 @@
 <!-- AUTO-GENERADO por scripts/generar_estado_actual.py — NO editar esta sección -->
-<!-- generated_at: 2026-12-29T22:36:04Z -->
-<!-- git_head: e7b88bf -->
+<!-- generated_at: 2026-12-30T22:37:58Z -->
+<!-- git_head: 7fac742 -->
 <!-- git_branch: main -->
 <!--
   ⚠️  AVISO PARA AGENTES IA:
@@ -11,13 +11,13 @@
     1. py -c "from datetime import datetime,timezone,timedelta; u=datetime.now(timezone.utc); a=u-timedelta(hours=3); print('UTC:',u.strftime('%Y-%m-%d %H:%M'),'| AR:',a.strftime('%Y-%m-%d %H:%M'))"
     2. cd C:\repos\PythiaxEngine ; git log --oneline -3 ; git status --short
 
-  Si el HEAD que ves en git ≠ e7b88bf → secciones de commits abajo DESACTUALIZADAS.
-  Si la hora real AR difiere de 2026-12-29 19:36 AR (Mar) → estado de crons abajo DESACTUALIZADO.
+  Si el HEAD que ves en git ≠ 7fac742 → secciones de commits abajo DESACTUALIZADAS.
+  Si la hora real AR difiere de 2026-12-30 19:37 AR (Mie) → estado de crons abajo DESACTUALIZADO.
 -->
 
 # ESTADO ACTUAL — PythiaxEngine
 
-*Auto-generado: 2026-12-29T22:36:04Z | `2026-12-29 19:36 AR (Mar)` | HEAD: `e7b88bf`*
+*Auto-generado: 2026-12-30T22:37:58Z | `2026-12-30 19:37 AR (Mie)` | HEAD: `7fac742`*
 
 ---
 
@@ -32,8 +32,8 @@
 > cd C:\repos\PythiaxEngine ; git log --oneline -5 ; git status --short
 > ```
 >
-> - **Si HEAD ≠ `e7b88bf`** → sección de commits desactualizada, ignorar.
-> - **Si hora AR ≠ `2026-12-29 19:36 AR (Mar)`** → estado de crons abajo desactualizado, recalcular.
+> - **Si HEAD ≠ `7fac742`** → sección de commits desactualizada, ignorar.
+> - **Si hora AR ≠ `2026-12-30 19:37 AR (Mie)`** → estado de crons abajo desactualizado, recalcular.
 
 ---
 
@@ -41,8 +41,8 @@
 
 | | Valor |
 |---|---|
-| Generado | `2026-12-29T22:36:04Z` |
-| Hora AR | `2026-12-29 19:36 AR (Mar)` |
+| Generado | `2026-12-30T22:37:58Z` |
+| Hora AR | `2026-12-30 19:37 AR (Mie)` |
 | Argentina | UTC-3, **sin DST** (nunca cambia) |
 | NYSE abre | 09:30 ET (EDT=UTC-4 verano) = **13:30 UTC = 10:30 AR** |
 
@@ -64,13 +64,13 @@
 
 ## Estado git (al momento de generación)
 
-**HEAD:** `e7b88bf` — chore(auto): update ESTADO_ACTUAL → 28daa35d5c4a752646947bdbc43c4932be174194 [skip ci]
-**Timestamp commit:** 2026-12-28 22:49:08 +0000
+**HEAD:** `7fac742` — chore(auto): update ESTADO_ACTUAL → e7b88bf481c3fdd820c9f2c55ce169ea9d6c556e [skip ci]
+**Timestamp commit:** 2026-12-29 22:36:04 +0000
 **Branch:** main
 
 ### Últimos 10 commits
 ```
-e7b88bf chore(auto): update ESTADO_ACTUAL → 28daa35d5c4a752646947bdbc43c4932be174194 [skip ci]
+7fac742 chore(auto): update ESTADO_ACTUAL → e7b88bf481c3fdd820c9f2c55ce169ea9d6c556e [skip ci]
 ```
 
 ### Working tree
